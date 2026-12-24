@@ -1,3 +1,21 @@
+<!-- project-guide -->
+# CrowdFade · Selective face blur
+
+[Browse source](https://github.com/PrShivashish/CrowdFadeAI/tree/main) · [Commit history](https://github.com/PrShivashish/CrowdFadeAI/commits/main/)
+
+Use a consented sample with more than one face. Check which face stays visible and inspect the boundaries of each blurred region before sharing any output.
+
+<details>
+<summary><strong>Follow the implementation</strong></summary>
+
+[app.py](./app.py) → [requirements.txt](./requirements.txt)
+
+</details>
+
+<!-- /project-guide -->
+
+---
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=CrowdFade%20AI&fontSize=42&fontColor=fff&animation=twinkling&fontAlignY=32&desc=Privacy%20Shield%20for%20Content%20Creators&descAlignY=52&descSize=18"/>
 </p>
@@ -441,5 +459,5 @@ MIT License — Do whatever you want, just don't blame us! 🚀
   <br/>
   <sub>If CrowdFade saved you time, consider giving it a ⭐</sub>
 </p>
-#   C r o w d F a d e A I  
- 
+#^@ ^@C^@r^@o^@w^@d^@F^@a^@d^@e^@A^@I^@^@
+^@
